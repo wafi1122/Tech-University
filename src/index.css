@@ -38,3 +38,7 @@ a{
   margin-left: 10px;
   width: 20px;
 }
+.btn.dark-btn{
+  background: #212EA0;
+  color: white;
+}
